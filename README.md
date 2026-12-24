@@ -1,10 +1,10 @@
 # Inside a Linux Kernel Rootkit
 
-**Written by Alon Soffer** · Version 2.0 · Analyst and defender edition
+**Written by Alon Soffer** · Version 1.0 · Analyst and defender edition
 
 Every tool you use to look at a Linux machine asks the kernel. If the kernel lies, every tool is wrong in the same way. This book studies a kernel rootkit, [Singularity](https://github.com/MatheuZSecurity/Singularity), from the side of the people who have to find it. It reads the source file by file, uses each technique as a way into the part of Linux it abuses, and ends every chapter with what a defender can see, check and prevent.
 
-**[Download the PDF](Inside_a_Linux_Kernel_Rootkit_v2.0.pdf)** (650 pages, 24 chapters in five parts, 39 figures, appendices, glossary and index).
+**[Download the PDF](Inside_a_Linux_Kernel_Rootkit_v1.0.pdf)** (650 pages, 24 chapters in five parts, 39 figures, appendices, glossary and index).
 
 ## What's inside
 
