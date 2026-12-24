@@ -1,0 +1,23 @@
+# Synthetic example written by hand to exercise audit_check.py.
+# It was NOT captured from any machine. Field order follows the kernel's
+# format strings at v6.4; values are invented. Event 2002 lacks its EXECVE
+# record, event 2003 lacks its OBJ_PID record, and serial 2004 is missing.
+type=SYSCALL msg=audit(1797500000.101:2001): arch=c000003e syscall=59 success=yes exit=0 a0=55d0c1a0 a1=55d0c1b0 a2=55d0c1c0 a3=0 items=2 ppid=900 pid=1501 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=3 comm="ls" exe="/usr/bin/ls" key="exec"
+type=EXECVE msg=audit(1797500000.101:2001): argc=3 a0="ls" a1="-l" a2="/tmp"
+type=CWD msg=audit(1797500000.101:2001): cwd="/home/analyst"
+type=PATH msg=audit(1797500000.101:2001): item=0 name="/usr/bin/ls" inode=1311 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797500000.101:2001): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=1402 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PROCTITLE msg=audit(1797500000.101:2001): proctitle=6C73002D6C002F746D70
+type=SYSCALL msg=audit(1797500003.442:2002): arch=c000003e syscall=59 success=yes exit=0 a0=55d0c2a0 a1=55d0c2b0 a2=55d0c2c0 a3=0 items=2 ppid=900 pid=1502 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=3 comm="cat" exe="/usr/bin/cat" key="exec"
+type=CWD msg=audit(1797500003.442:2002): cwd="/home/analyst"
+type=PATH msg=audit(1797500003.442:2002): item=0 name="/usr/bin/cat" inode=1288 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797500003.442:2002): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=1402 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PROCTITLE msg=audit(1797500003.442:2002): proctitle=636174002F70726F632F343332312F737461747573
+type=SYSCALL msg=audit(1797500007.019:2003): arch=c000003e syscall=62 success=yes exit=0 a0=10e1 a1=f a2=0 a3=0 items=0 ppid=900 pid=900 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=3 comm="bash" exe="/usr/bin/bash" key="signal"
+type=PROCTITLE msg=audit(1797500007.019:2003): proctitle="-bash"
+type=SYSCALL msg=audit(1797500012.230:2005): arch=c000003e syscall=59 success=yes exit=0 a0=55d0c3a0 a1=55d0c3b0 a2=55d0c3c0 a3=0 items=2 ppid=900 pid=1503 auid=1000 uid=1000 gid=1000 euid=1000 suid=1000 fsuid=1000 egid=1000 sgid=1000 fsgid=1000 tty=pts0 ses=3 comm="id" exe="/usr/bin/id" key="exec"
+type=EXECVE msg=audit(1797500012.230:2005): argc=1 a0="id"
+type=CWD msg=audit(1797500012.230:2005): cwd="/home/analyst"
+type=PATH msg=audit(1797500012.230:2005): item=0 name="/usr/bin/id" inode=1295 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797500012.230:2005): item=1 name="/lib64/ld-linux-x86-64.so.2" inode=1402 dev=08:20 mode=0100755 ouid=0 ogid=0 rdev=00:00 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PROCTITLE msg=audit(1797500012.230:2005): proctitle="id"

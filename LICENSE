@@ -1,0 +1,16 @@
+Inside a Linux Kernel Rootkit
+Copyright (c) 2026 Alon Soffer
+
+The book "Inside a Linux Kernel Rootkit" (the file Inside_a_Linux_Kernel_Rootkit_v2.0.pdf
+and any later editions published in this repository) is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+You are free to share and adapt the material for non-commercial purposes, provided you
+give appropriate credit to Alon Soffer, indicate if changes were made, and distribute
+your contributions under the same license.
+
+The full license text is at:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The lab scripts in the labs/ directory are licensed separately under the MIT License;
+see labs/LICENSE.
